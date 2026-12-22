@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: AGPL-3.0-or-later
+// SPDX-License-Identifier: Apache-2.0
 // Copyright (C) 2026 MOSSLS
 
 //! effectcraft-helper-mos-dissolve: EffectCraft external effect helper providing `mos_消散` (`mos.dissolve`).

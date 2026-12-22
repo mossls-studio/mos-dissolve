@@ -2,7 +2,7 @@
 name = "effectcraft-helper-mos-dissolve"
 version = "1.0.0"
 edition = "2021"
-license = "AGPL-3.0-or-later"
+license = "Apache-2.0"
 description = "EffectCraft external helper providing mos_消散 / mos_dissolve (text particle dissolve & pixel separation)"
 
 [[bin]]
